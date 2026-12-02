@@ -1,0 +1,66 @@
+:root { --navy: #143b48; --teal: #157b86; --sand: #f5e7cf; --cream: #fffaf1; --ink: #233a40; --orange: #c86737; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: 'Poppins', Arial, sans-serif; font-size: 16px; color: var(--ink); background: var(--cream); line-height: 1.6; }
+    a { color: inherit; } a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible { outline: 3px solid #e0a24b; outline-offset: 3px; }
+    .site-header { background: var(--navy); color: white; padding: 18px 24px; position: sticky; top: 0; z-index: 10; box-shadow: 0 3px 16px #112d351b; }
+    .nav-wrap { max-width: 1080px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 15px; flex-wrap: wrap; }
+    .brand { font-size: 1.25rem; font-weight: 800; letter-spacing: .3px; text-decoration: none; }
+    .nav-links { display:flex; gap: 8px; flex-wrap: wrap; }
+    .nav-links a { text-decoration: none; font-size: .95rem; font-weight: 600; padding: 8px 12px; border-radius: 20px; }
+    .nav-links a:hover { background: #ffffff22; }
+    .hero { min-height: 460px; background: radial-gradient(circle at 78% 18%, #f2c780 0 7%, transparent 7.3%), linear-gradient(145deg,#1c7286,#2c8990 45%,#a9c4a6 100%); color: white; position:relative; overflow: hidden; display:flex; align-items:center; }
+    .hero::after { content: ''; position:absolute; bottom:-90px; left:-4%; width:110%; height: 180px; background: #f3d5a1; border-radius:50% 50% 0 0; opacity: .9; }
+    .hero-inner { max-width:1080px; margin: auto; padding: 70px 24px 110px; position:relative; z-index:1; }
+    .eyebrow { text-transform: uppercase; letter-spacing: .17em; font-weight: 700; font-size: .78rem; }
+    h1 { font-size:clamp(2.6rem, 7vw, 5.7rem); line-height:1.06; margin:15px 0 20px; max-width:750px; }
+    .hero p { max-width: 570px; font-size: 1.14rem; margin:0 0 30px; }
+    .button { display:inline-block; background:#fff6e5; color:var(--navy); text-decoration:none; padding:12px 23px; border-radius:999px; font-weight: 800; border: none; cursor:pointer; }
+    .button:hover { background: #ffe6b7; }
+    section { scroll-margin-top:110px; }
+    .section { max-width:1080px; margin:0 auto; padding: 72px 24px; }
+    .section-heading { text-align:center; margin-bottom: 35px; }
+    .section-heading .eyebrow { color:var(--orange); }
+    h2 { font-size: clamp(1.8rem, 4vw, 2.7rem); color:var(--navy); line-height:1.2; margin:10px 0 14px; }
+    .section-heading p { max-width:650px; margin:auto; color:#536b70; }
+    .gallery { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap:22px; }
+    .place-card { background:white; border:1px solid #e9e2d7; border-radius:18px; overflow:hidden; box-shadow:0 8px 24px #12384912; }
+    .place-card img { display:block; width:100%; aspect-ratio: 4/3; object-fit:cover; background:#cbdfe1; }
+    /* CSS Effects Challenge: smoothly scale, rotate and brighten gallery images */
+    .place-card img { transition: transform 0.35s ease, filter 0.35s ease; }
+    .place-card img:hover {
+      transform: scale(1.10) rotate(3deg);
+      filter: brightness(1.12) saturate(1.15);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .place-card img { transition: none; }
+      .place-card img:hover { transform: none; }
+    }
+    .card-copy { padding:22px; }
+    h3 { color:var(--navy); margin:0 0 10px; font-size:1.23rem; }
+    .card-copy p { margin:0; color:#536b70; }
+    .highlight { background: var(--sand); }
+    .video-wrap { max-width: 800px; margin:auto; }
+    .video-frame { position:relative; aspect-ratio:16/9; border-radius:18px; overflow:hidden; background:var(--navy); box-shadow:0 10px 28px #12384926; }
+    .video-frame iframe { width:100%; height:100%; border:0; }
+    .video-caption { font-size:.9rem; color:#5c6d70; margin-top: 10px; }
+    .contact-grid { display:grid; grid-template-columns: 1fr 1.2fr; gap:46px; align-items:start; }
+    .contact-text p { max-width:390px; color:#536b70; }
+    form { background:white; border:1px solid #e9e2d7; border-radius:18px; padding:26px; box-shadow:0 8px 24px #12384912; }
+    label { display:block; font-weight:700; margin-bottom:6px; }
+    /* Step 4 CSS Assignment: style contact form inputs */
+    input, textarea {
+      font-family: 'Poppins', Arial, sans-serif;
+      font-size: 16px;
+      width: 95%;
+      margin: 0 0 20px;
+      border: 2px solid #157b86;
+      border-radius: 12px;
+      padding: 11px 12px;
+    }
+    @media (max-width: 700px) { input, textarea { width: 100%; } }
+    textarea { min-height:110px; resize:vertical; }
+    button { background:var(--teal)!important; color:white!important; }
+    .message { margin:12px 0 0; color:#186b51; font-weight:600; }
+    footer { background:var(--navy); color:#e9f3f4; text-align:center; padding:29px 20px; font-size:.92rem; }
+    @media(max-width:700px) { .gallery,.contact-grid { grid-template-columns:1fr; } .hero { min-height:400px; } .section { padding:60px 20px; } .site-header { position:static; } }
