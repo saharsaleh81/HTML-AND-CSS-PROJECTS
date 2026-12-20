@@ -64,3 +64,56 @@
     .message { margin:12px 0 0; color:#186b51; font-weight:600; }
     footer { background:var(--navy); color:#e9f3f4; text-align:center; padding:29px 20px; font-size:.92rem; }
     @media(max-width:700px) { .gallery,.contact-grid { grid-template-columns:1fr; } .hero { min-height:400px; } .section { padding:60px 20px; } .site-header { position:static; } }
+/* Lightbox background */
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Enlarged image */
+#lightboxImage {
+    max-width: 80%;
+    max-height: 85vh;
+    object-fit: contain;
+}
+
+/* Close button */
+#closeLightbox {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+/* Previous and next buttons */
+#prevImage,
+#nextImage {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 40px;
+    cursor: pointer;
+}
+
+#prevImage {
+    left: 25px;
+}
+
+#nextImage {
+    right: 25px;
+}
+
+/* Make gallery images clickable */
+#gallery img {
+    cursor: pointer;
+}
